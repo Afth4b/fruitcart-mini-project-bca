@@ -1,0 +1,71 @@
+/* General styling for body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7e0; /* Light green background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container for the login form */
+.login_container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+}
+
+/* Styling for form heading */
+.login_form h1 {
+    font-size: 24px;
+    color: #226B22; /* Dark green for headings */
+}
+
+/* Styling for input fields and form elements */
+.text_input {
+    width: calc(100% - 20px);
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #84c684; /* Green border for inputs */
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+/* Submit button styling */
+.login{
+    background: linear-gradient(to bottom, #66bb6a, #2e7d32); /* Green gradient */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.login:hover {
+    background: linear-gradient(to bottom, #2e7d32, #66bb6a); /* Inverse hover effect */
+}
+
+
+
+button:active {
+    background: #1b5e20; /* Darker green for active button */
+}
+
+/* Label styling */
+label {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Logo styling */
+.logo-fruitcart {
+    width: 110px;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,158 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Styling for the header section */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 2px;
+    box-shadow: 5px 5px 14px rgb(34, 139, 34);
+}
+
+.logo {
+    width: 85px;
+}
+
+.emp-dash h1 {
+    color: rgb(34, 139, 34);
+    font-weight: 600;
+}
+
+.back {
+    background: linear-gradient(to bottom, #66bb6a, rgb(34, 139, 34));
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.back:hover {
+    background: linear-gradient(to bottom, #388e3c, #66bb6a);
+}
+
+.content{
+    padding: 5px;
+    display: flex;
+}
+
+.forms {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border: 1px solid #388e3c;
+    border-radius: 10px;
+    /* width: 20px; */
+    height: 414px;
+    /* margin-left: auto; */
+    margin: auto;
+    width: 340px;
+    margin-top: 030px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 25px;
+    color: #388e3c;
+}
+
+label {
+    margin-bottom: 5px;
+    display: block;
+    color: #388e3c;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="password"], select {
+    margin-bottom: 5px;
+    width: 100%;
+    height: 35px;
+    border: 2px solid rgb(27, 94, 32);
+}
+
+button[type="submit"] {
+    background: #388e3c;
+    color: white;
+    padding: 10px;
+    border: 1px solid rgb(27, 94, 32);
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Styling the employee table */
+.employee-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.employee-table caption {
+    font-size: 20px;
+    color: #388e3c;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+.employee-table th, .employee-table td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.employee-table th {
+    background-color: rgb(34, 139, 34);
+    color: white;
+    font-weight: 600;
+    width: 200px;
+}
+
+.employee-table td {
+    background-color: #f9f9f9;
+}
+
+.employee-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.employee-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.search-input{
+    border: 1px solid #228b22;
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 15px;
+    height: 45px;
+}
+
+.display{
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.add-form {
+    padding: 10px;
+    margin: auto;
+}

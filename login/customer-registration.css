@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7e0; /* Light green background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.form_container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+}
+
+h1 {
+    color: #226B22; /* Dark green for headings */
+}
+
+.text_input {
+    width: calc(100% - 20px);
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #84c684; /* Green border for inputs */
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+button[type="submit"] {
+    background: linear-gradient(to bottom, #66bb6a, #2e7d32); /* Green gradient */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button[type="submit"]:hover {
+    background: linear-gradient(to bottom, #2e7d32, #66bb6a); /* Inverse hover effect */
+}

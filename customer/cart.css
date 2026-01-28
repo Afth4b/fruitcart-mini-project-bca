@@ -1,0 +1,130 @@
+/* General Body and Cart Container Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+.cart-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.empty-cart {
+    text-align: center;
+    font-size: 18px;
+    color: #999;
+}
+
+/* Table Styles */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.cart-table th, .cart-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.product-name {
+    font-size: 16px;
+    color: #333;
+}
+
+.quantity, .price, .total-price {
+    font-size: 14px;
+    color: #666;
+}
+
+.actions {
+    text-align: center;
+}
+
+.update-btn, .remove-btn {
+    padding: 5px 10px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.update-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.remove-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.update-btn:hover {
+    background-color: #45a049;
+}
+
+.remove-btn:hover {
+    background-color: #e41f16;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+    .cart-table th, .cart-table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .update-btn, .remove-btn {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+}
+
+.cart-actions{
+    text-align: right;
+}
+
+.backBtn{
+    height: 25px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    width: 70px;
+}
+
+.backBtn:hover{
+    background-color: #ffffff;
+    color: black;
+}
+
+.submit-btn{
+    height: 25px;
+    color: white;
+    background-color: green;
+    font-weight: bold;
+    border: none;
+}
+
+.submit-btn:hover{
+    color: green;
+    background-color: white;
+    border: 1px solid green;
+}

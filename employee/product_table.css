@@ -1,0 +1,115 @@
+/* General table styling */
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+    background-color: #f9f9f9;
+}
+
+/* Header styling */
+.product-table thead th {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* Body rows styling */
+.product-table tbody tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.product-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.product-table tbody tr:hover {
+    background-color: #e0f7fa;
+}
+
+/* Cell styling */
+.product-table td {
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Image cell styling */
+.product-table td img {
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+.product-table td img:hover {
+    transform: scale(1.2);
+}
+
+/* Button styling */
+.product-table button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.product-table button[name="productdel"] {
+    background-color: #d9534f;
+}
+
+.product-table button[name="productdel"]:hover {
+    background-color: #c9302c;
+}
+
+/* Quantity input box styling */
+.product-table input[type="number"] {
+    width: 50px;
+    padding: 4px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .product-table thead {
+        display: none;
+    }
+
+    .product-table, .product-table tbody, .product-table tr, .product-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .product-table tr {
+        margin-bottom: 10px;
+        border-bottom: 2px solid #ddd;
+        transform: scale(1.03);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .product-table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    .product-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        font-weight: bold;
+        text-align: left;
+    }
+}
+
+.quantity-input{
+    width: 80px;
+    border: 1px solid green;
+}
